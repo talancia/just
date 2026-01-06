@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 18, "column": 0}, "map": {"version":3,"sources":["file:///C:/Talencia%20project/admin-panel/src/app/communications/alerts/page.tsx"],"sourcesContent":["\r\nexport default function SystemAlertsPage() {\r\n    return (\r\n        <div className=\"p-6\">\r\n            <h1 className=\"text-2xl font-bold mb-4\">System Email & Alerts</h1>\r\n            <p className=\"text-gray-500\">Broadcast messages and system notifications to users.</p>\r\n        </div>\r\n    );\r\n}\r\n"],"names":[],"mappings":";;;;;;AACe,SAAS;IACpB,qBACI,8OAAC;QAAI,WAAU;;0BACX,8OAAC;gBAAG,WAAU;0BAA0B;;;;;;0BACxC,8OAAC;gBAAE,WAAU;0BAAgB;;;;;;;;;;;;AAGzC"}}]
+}
